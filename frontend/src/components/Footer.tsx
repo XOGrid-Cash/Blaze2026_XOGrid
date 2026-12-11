@@ -7,7 +7,7 @@ import {
   ArrowUp,
   ArrowUpRight,
 } from "lucide-react";
-import { SiGithub, SiTelegram } from "react-icons/si";
+import { SiGithub, SiTelegram, SiX } from "react-icons/si";
 
 import xogridlogo from "../assets/images/xogridlogo.png";
 
@@ -204,8 +204,10 @@ function Footer() {
       <div className="pointer-events-none absolute -right-20 bottom-0 h-64 w-64 rounded-full bg-orange-500/[0.05] blur-[110px]" />
 
       <div className="relative z-10 mx-auto max-w-7xl px-6 pb-8 pt-16 sm:px-8 lg:px-12 2xl:max-w-[1600px] 2xl:px-16 2xl:pb-10 2xl:pt-20 3xl:max-w-[1850px] 3xl:px-20 3xl:pb-12 3xl:pt-24 4xl:max-w-[2100px] 4xl:px-24">
+
         {/* Main footer */}
         <div className="grid grid-cols-1 gap-12 border-b border-white/[0.08] pb-14 md:grid-cols-2 lg:grid-cols-4 lg:gap-10 2xl:gap-14 2xl:pb-16 3xl:gap-16 3xl:pb-20">
+
           {/* Brand */}
           <div className="lg:col-span-2">
             <Link to="/" className="inline-flex items-center gap-3">
@@ -259,6 +261,7 @@ function Footer() {
           </p>
 
           <div className="flex flex-wrap items-center gap-4 2xl:gap-6">
+
             {/* GitHub */}
             <a
               href="https://github.com/XOGrid-Cash/Blaze2026_XOGrid"
@@ -269,6 +272,18 @@ function Footer() {
               className="xogrid-footer-social 2xl:!h-11 2xl:!w-11"
             >
               <SiGithub size={17} />
+            </a>
+
+            {/* X (Twitter) */}
+            <a
+              href="https://x.com/XOGrid_"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="XOGrid on X"
+              title="X (Twitter)"
+              className="xogrid-footer-social 2xl:!h-11 2xl:!w-11"
+            >
+              <SiX size={17} />
             </a>
 
             {/* Telegram */}
@@ -326,6 +341,7 @@ function Footer() {
 
       {/* Animated waves */}
       <div className="pointer-events-none absolute bottom-0 left-0 right-0 h-40 overflow-hidden sm:h-48 lg:h-60 2xl:h-72 3xl:h-80">
+
         {/* Purple wave */}
         <svg
           className="absolute bottom-0 left-0 h-full w-[200%] animate-wave"
